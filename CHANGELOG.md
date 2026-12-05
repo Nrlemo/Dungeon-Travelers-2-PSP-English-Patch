@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0-rc2
+
+- The dedication screen stays 8 seconds longer (any button still skips it).
+
 ## v1.0-rc1
 
 First release candidate.
