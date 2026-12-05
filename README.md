@@ -58,8 +58,8 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 | File | MD5 | Size |
 |---|---|---|
 | Japanese ISO (NPJH-50744), required base | `c044fb8e3298959998c0f65611285799` | 920,387,584 B |
-| `DungeonTravelers2_PSP_EN_v1.0-rc2.xdelta` | `e98f6c500da01be40f128a2f91974ae1` | 11,900,715 B |
-| Patched ISO (result), v1.0-rc2 | `ecd6b849d65ea4a3a161435ec5a93c1e` | |
+| `DungeonTravelers2_PSP_EN_v1.0-rc3.xdelta` | `7f4c09763dcb5a4d343fd034677c4bc8` | 11,904,320 B |
+| Patched ISO (result), v1.0-rc3 | `7fc7cca14493d8b7eaf3d3d61e92c16b` | |
 
 **2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases).
 
@@ -69,7 +69,7 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 - **Command line:**
 
 ```sh
-xdelta3 -d -s "Dungeon Travelers 2 (Japan).iso" DungeonTravelers2_PSP_EN_v1.0-rc2.xdelta "Dungeon Travelers 2 (English).iso"
+xdelta3 -d -s "Dungeon Travelers 2 (Japan).iso" DungeonTravelers2_PSP_EN_v1.0-rc3.xdelta "Dungeon Travelers 2 (English).iso"
 ```
 
 Your original ISO is never modified. The expected MD5 of the result is listed in each release (`scripts/verify_md5.sh <file> <md5>`).

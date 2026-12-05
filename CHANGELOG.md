@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0-rc3
+
+- Both QR codes on the dedication screen now have the same size.
+
 ## v1.0-rc2
 
 - The dedication screen stays 8 seconds longer (any button still skips it).
