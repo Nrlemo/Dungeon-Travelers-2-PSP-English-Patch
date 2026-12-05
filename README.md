@@ -2,10 +2,10 @@
 
 ![Platform: PSP](https://img.shields.io/badge/platform-PSP-555555)
 ![Translation: Japanese to English](https://img.shields.io/badge/translation-Japanese%20%E2%86%92%20English-blue)
-![Status: release candidate](https://img.shields.io/badge/status-release%20candidate-orange)
+![Status: fully playable](https://img.shields.io/badge/status-fully%20playable-brightgreen)
 ![Font: VWF](https://img.shields.io/badge/font-variable--width%20(VWF)-purple)
-[![Latest release](https://img.shields.io/github/v/release/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch?include_prereleases&label=release&color=yellow)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases)
-[![Total downloads](https://img.shields.io/github/downloads/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/total?label=total%20downloads)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases)
+[![Release: v1.0-rc4](https://img.shields.io/badge/release-v1.0--rc4-yellow)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4)
+[![Total downloads](https://img.shields.io/github/downloads/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/total?label=total%20downloads&cacheSeconds=300)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4)
 [![Open issues](https://img.shields.io/github/issues/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch?label=issues)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/issues)
 
 An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fuuin** (NPJH-50744), which was only released in Japan on PSP. It is distributed as an xdelta patch for your own Japanese dump.
@@ -15,7 +15,7 @@ An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fu
   <br><sub>Cover art © AQUAPLUS, shown only to identify the game.</sub>
 </p>
 
-**Download:** [Releases page](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases)
+**Download:** [v1.0-rc4](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4) · [all releases](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases)
 
 ## What is translated
 
@@ -28,7 +28,7 @@ An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fu
 
 ## Status
 
-Release candidate. Menus, guild, battles and extras have been played through by the maintainer **on the PPSSPP emulator only**.
+**Fully playable.** Current build: release candidate [v1.0-rc4](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4). Menus, guild, battles and extras have been played through by the maintainer **on the PPSSPP emulator only**.
 
 > ⚠️ **Never tested on real hardware** (PSP or PS Vita / Adrenaline). Reports are very welcome.
 
