@@ -23,7 +23,7 @@ An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fu
 - Menus, items, equipment, skills, classes, monsters, quests, trophies, save data information and system messages.
 - A dedication screen in place of the second developer logo at startup (Sting developed the game; see credits).
 - A variable-width Latin font, and wider text columns so English names are not cut off.
-- Text drawn in graphics: title menu, battle commands, world map, labels and name plates.
+- Text drawn in graphics: title menu, chapter title cards, battle commands, world map, labels and name plates.
 - The prologue video, with the English version from the PC release; Japanese audio is unchanged.
 
 ## Status
@@ -35,7 +35,7 @@ Release candidate. Menus, guild, battles and extras have been played through by 
 Known issues:
 
 - The full story has not been reviewed line by line: expect occasional mismatches or wording problems.
-- Chapter title cards and the in-game tutorial pictures are still in Japanese.
+- The in-game tutorial pictures are still in Japanese.
 - The ending and opening videos are the original ones.
 
 ## Screenshots
@@ -44,10 +44,17 @@ Captured on PPSSPP.
 
 | | |
 |---|---|
-| <img src="screenshots/gallery/00-dedication.png" alt="Dedication screen"> | <img src="screenshots/gallery/01-title.png" alt="Title screen"> |
-| <img src="screenshots/gallery/02-guild-menu.png" alt="Guild menu"> | <img src="screenshots/gallery/03-prologue.png" alt="Prologue"> |
-| <img src="screenshots/gallery/04-dungeon.png" alt="Dungeon"> | <img src="screenshots/gallery/05-trophies.png" alt="Trophies"> |
-| <img src="screenshots/gallery/06-save-data.png" alt="Save data"> | |
+| <img src="screenshots/gallery/00-dedication.png" alt="Screenshot"> | <img src="screenshots/gallery/01-title.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00003.png" alt="Screenshot"> | <img src="screenshots/gallery/NPJH50744_00004.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00005.png" alt="Screenshot"> | <img src="screenshots/gallery/NPJH50744_00006.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00007.png" alt="Screenshot"> | <img src="screenshots/gallery/NPJH50744_00008.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00009.png" alt="Screenshot"> | <img src="screenshots/gallery/NPJH50744_00010.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00011.png" alt="Screenshot"> | <img src="screenshots/gallery/NPJH50744_00012.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00013.png" alt="Screenshot"> | <img src="screenshots/gallery/NPJH50744_00014.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00015.png" alt="Screenshot"> | <img src="screenshots/gallery/NPJH50744_00016.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00017.png" alt="Screenshot"> | <img src="screenshots/gallery/NPJH50744_00018.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00019.png" alt="Screenshot"> | <img src="screenshots/gallery/NPJH50744_00020.png" alt="Screenshot"> |
+| <img src="screenshots/gallery/NPJH50744_00024.png" alt="Screenshot"> |  |
 
 ## Installation
 
@@ -58,8 +65,8 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 | File | MD5 | Size |
 |---|---|---|
 | Japanese ISO (NPJH-50744), required base | `c044fb8e3298959998c0f65611285799` | 920,387,584 B |
-| `DungeonTravelers2_PSP_EN_v1.0-rc3.xdelta` | `7f4c09763dcb5a4d343fd034677c4bc8` | 11,904,320 B |
-| Patched ISO (result), v1.0-rc3 | `7fc7cca14493d8b7eaf3d3d61e92c16b` | |
+| `DungeonTravelers2_PSP_EN_v1.0-rc4.xdelta` | `70af2152656e976d1f8cd11abfc5c33c` | 12,733,698 B |
+| Patched ISO (result), v1.0-rc4 | `dbbf0fdbd68dd5d87f744678c1b94df9` | 920,606,720 B |
 
 **2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases).
 
@@ -69,7 +76,7 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 - **Command line:**
 
 ```sh
-xdelta3 -d -s "Dungeon Travelers 2 (Japan).iso" DungeonTravelers2_PSP_EN_v1.0-rc3.xdelta "Dungeon Travelers 2 (English).iso"
+xdelta3 -d -s "Dungeon Travelers 2 (Japan).iso" DungeonTravelers2_PSP_EN_v1.0-rc4.xdelta "Dungeon Travelers 2 (English).iso"
 ```
 
 Your original ISO is never modified. The expected MD5 of the result is listed in each release (`scripts/verify_md5.sh <file> <md5>`).

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0-rc4
+
+- Chapter title cards in English (from the PC release).
+- New screenshot gallery.
+
 ## v1.0-rc3
 
 - Both QR codes on the dedication screen now have the same size.
