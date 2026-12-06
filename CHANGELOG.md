@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0-rc6
+
+- Prologue video re-encoded to match the original stream layout, to fix it being skipped on real PSP hardware (#2, #3). Not yet confirmed on hardware.
+- Shorter enchantment suffix: "of Numbing", so long item names fit.
+- Untranslated dungeon name label now reads "Otherworld Corridor".
+
 ## v1.0-rc4
 
 - Chapter title cards in English (from the PC release).

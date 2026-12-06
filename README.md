@@ -4,8 +4,8 @@
 ![Translation: Japanese to English](https://img.shields.io/badge/translation-Japanese%20%E2%86%92%20English-blue)
 ![Status: fully playable](https://img.shields.io/badge/status-fully%20playable-brightgreen)
 ![Font: VWF](https://img.shields.io/badge/font-variable--width%20(VWF)-purple)
-[![Release: v1.0-rc4](https://img.shields.io/badge/release-v1.0--rc4-yellow)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4)
-[![Total downloads](https://img.shields.io/github/downloads/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/total?label=total%20downloads&cacheSeconds=300)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4)
+[![Release: v1.0-rc6](https://img.shields.io/badge/release-v1.0--rc6-yellow)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc6)
+[![Total downloads](https://img.shields.io/github/downloads/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/total?label=total%20downloads&cacheSeconds=300)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc6)
 [![Open issues](https://img.shields.io/github/issues/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch?label=issues)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/issues)
 
 An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fuuin** (NPJH-50744), which was only released in Japan on PSP. It is distributed as an xdelta patch for your own Japanese dump.
@@ -15,7 +15,7 @@ An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fu
   <br><sub>Cover art © AQUAPLUS, shown only to identify the game.</sub>
 </p>
 
-**Download:** [v1.0-rc4](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4) · [all releases](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases)
+**Download:** [v1.0-rc6](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc6) · [all releases](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases)
 
 ## What is translated
 
@@ -28,9 +28,9 @@ An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fu
 
 ## Status
 
-**Fully playable.** Current build: release candidate [v1.0-rc4](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc4). Menus, guild, battles and extras have been played through by the maintainer **on the PPSSPP emulator only**.
+**Fully playable.** Current build: release candidate [v1.0-rc6](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc6). Menus, guild, battles and extras have been played through by the maintainer **on the PPSSPP emulator only**.
 
-> ⚠️ **Never tested on real hardware** (PSP or PS Vita / Adrenaline). Reports are very welcome.
+> ⚠️ **Developed and tested on emulator only.** Users reported that v1.0-rc4 skips the prologue video on real PSPs ([#2](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/issues/2), [#3](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/issues/3)); v1.0-rc6 includes a fix that **is not yet confirmed on hardware**. Reports are very welcome.
 
 Known issues:
 
@@ -65,8 +65,8 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 | File | MD5 | Size |
 |---|---|---|
 | Japanese ISO (NPJH-50744), required base | `c044fb8e3298959998c0f65611285799` | 920,387,584 B |
-| `DungeonTravelers2_PSP_EN_v1.0-rc4.xdelta` | `70af2152656e976d1f8cd11abfc5c33c` | 12,733,698 B |
-| Patched ISO (result), v1.0-rc4 | `dbbf0fdbd68dd5d87f744678c1b94df9` | 920,606,720 B |
+| `DungeonTravelers2_PSP_EN_v1.0-rc6.xdelta` | `5aa45b36059382fc09fdc29c59136774` | 13,525,879 B |
+| Patched ISO (result), v1.0-rc6 | `adc99dc77c76bddeb0d77850168641e4` | 920,606,720 B |
 
 **2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases).
 
@@ -76,7 +76,7 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 - **Command line:**
 
 ```sh
-xdelta3 -d -s "Dungeon Travelers 2 (Japan).iso" DungeonTravelers2_PSP_EN_v1.0-rc4.xdelta "Dungeon Travelers 2 (English).iso"
+xdelta3 -d -s "Dungeon Travelers 2 (Japan).iso" DungeonTravelers2_PSP_EN_v1.0-rc6.xdelta "Dungeon Travelers 2 (English).iso"
 ```
 
 Your original ISO is never modified. The expected MD5 of the result is listed in each release (`scripts/verify_md5.sh <file> <md5>`).
