@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0-rc7
+
+- Quest board: "Collect" requests showed a number instead of the item name (#4).
+- Quest rewards now read "Straw Hat x1" instead of "Straw HatX 1" (#4).
+- "Phys Barrie" is now "PhysBarr".
+- The shorter "of Numbing" suffix is now applied to the second copy of the item data too.
+
 ## v1.0-rc6
 
 - Prologue video re-encoded to match the original stream layout, to fix it being skipped on real PSP hardware (#2, #3). Not yet confirmed on hardware.
