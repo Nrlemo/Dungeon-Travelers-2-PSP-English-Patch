@@ -4,8 +4,8 @@
 ![Translation: Japanese to English](https://img.shields.io/badge/translation-Japanese%20%E2%86%92%20English-blue)
 ![Status: fully playable](https://img.shields.io/badge/status-fully%20playable-brightgreen)
 ![Font: VWF](https://img.shields.io/badge/font-variable--width%20(VWF)-purple)
-[![Release: v1.0-rc7](https://img.shields.io/badge/release-v1.0--rc7-yellow)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc7)
-[![Total downloads](https://img.shields.io/github/downloads/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/total?label=total%20downloads&cacheSeconds=300)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc7)
+[![Release: v1.0-rc8](https://img.shields.io/badge/release-v1.0--rc8-yellow)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc8)
+[![Total downloads](https://img.shields.io/github/downloads/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/total?label=total%20downloads&cacheSeconds=300)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc8)
 [![Open issues](https://img.shields.io/github/issues/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch?label=issues)](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/issues)
 
 An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fuuin** (NPJH-50744), which was only released in Japan on PSP. It is distributed as an xdelta patch for your own Japanese dump.
@@ -15,7 +15,7 @@ An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fu
   <br><sub>Cover art © AQUAPLUS, shown only to identify the game.</sub>
 </p>
 
-**Download:** [v1.0-rc7](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc7) · [all releases](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases)
+**Download:** [v1.0-rc8](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc8) · [all releases](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases)
 
 ## What is translated
 
@@ -28,7 +28,7 @@ An English fan patch for **Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fu
 
 ## Status
 
-**Fully playable.** Current build: release candidate [v1.0-rc7](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc7). Menus, guild, battles and extras have been played through by the maintainer **on the PPSSPP emulator only**.
+**Fully playable.** Current build: release candidate [v1.0-rc8](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases/tag/v1.0-rc8). Menus, guild, battles and extras have been played through by the maintainer **on the PPSSPP emulator only**.
 
 > ⚠️ **Developed and tested on emulator only.** v1.0-rc4 skipped the prologue video on real PSPs ([#2](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/issues/2), [#3](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/issues/3)); a user confirmed on hardware that the fix introduced in v1.0-rc6 works. Reports are very welcome.
 
@@ -65,8 +65,8 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 | File | MD5 | Size |
 |---|---|---|
 | Japanese ISO (NPJH-50744), required base | `c044fb8e3298959998c0f65611285799` | 920,387,584 B |
-| `DungeonTravelers2_PSP_EN_v1.0-rc7.xdelta` | `7de19f1cccfdcae3ca6935faea596b31` | 13,548,837 B |
-| Patched ISO (result), v1.0-rc7 | `32b2cb8f747a18bd827b049dbb971515` | 920,606,720 B |
+| `DungeonTravelers2_PSP_EN_v1.0-rc8.xdelta` | `39429ddf39f9715c786e8d63289666fd` | 13,527,829 B |
+| Patched ISO (result), v1.0-rc8 | `3e19199e3d63e8766086f22275f7e33e` | 920,606,720 B |
 
 **2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/Dungeon-Travelers-2-PSP-English-Patch/releases).
 
@@ -76,7 +76,7 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 - **Command line:**
 
 ```sh
-xdelta3 -d -s "Dungeon Travelers 2 (Japan).iso" DungeonTravelers2_PSP_EN_v1.0-rc7.xdelta "Dungeon Travelers 2 (English).iso"
+xdelta3 -d -s "Dungeon Travelers 2 (Japan).iso" DungeonTravelers2_PSP_EN_v1.0-rc8.xdelta "Dungeon Travelers 2 (English).iso"
 ```
 
 Your original ISO is never modified. The expected MD5 of the result is listed in each release (`scripts/verify_md5.sh <file> <md5>`).

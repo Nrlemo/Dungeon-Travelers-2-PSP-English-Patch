@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0-rc8
+
+- Weapon help bar: the speed rank was cut off for weapons with long names (#5). Weapon type and speed now have a fixed position, and the label reads "Speed B+" (was "Speed RANK B+").
+
 ## v1.0-rc7
 
 - Quest board: "Collect" requests showed a number instead of the item name (#4).
